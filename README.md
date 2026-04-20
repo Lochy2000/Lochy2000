@@ -28,8 +28,10 @@ The secrets in the sauce.
 ---
 
 ## Currently Learning & Working On
+- Big Data & Advanced Data
+- Apache spark
 - Exploring multi-agent AI tooling with FastAPI and LLMs like Gemini
-- Improving internal dev tooling and workflow automation
+- Improving internal dev tooling and workflow automation. E.g calendar automation, email automation etc.
 - Setting up continuous deployment
 
 ---
