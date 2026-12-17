@@ -27,15 +27,7 @@ The secrets in the sauce.
 </picture>
 ---
 
-## Currently Learning & Working On
-- Big Data & Advanced Data
-- Apache spark
-- Exploring multi-agent AI tooling with FastAPI and LLMs like Gemini
-- Improving internal dev tooling and workflow automation. E.g calendar automation, email automation etc.
-- Setting up continuous deployment
-
----
-## 📬 Get in Touch
+## Get in Touch
 
 - Email: lochlann_oht@hotmail.com  
 - LinkedIn: [linkedin.com/in/lochy-dev](https://www.linkedin.com/in/lochy-dev)
